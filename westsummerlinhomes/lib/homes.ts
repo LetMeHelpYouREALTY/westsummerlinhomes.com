@@ -125,7 +125,7 @@ const sampleHomes = [
     propertyType: 'Single Family',
     status: 'Active',
     imageUrl: '/api/placeholder/800/600',
-    description: 'Spacious family home with great outdoor living space',
+    description: 'Spacious 4-bedroom home with great outdoor living space',
     features: ['Covered Patio', 'Updated Kitchen', 'Bonus Room', '2-Car Garage'],
     lastUpdated: new Date('2024-01-09T15:10:00Z')
   },

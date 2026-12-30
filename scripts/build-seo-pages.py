@@ -114,7 +114,7 @@ NEIGHBORHOOD_PAGES = [
         "title": "The Trails Summerlin Homes for Sale | Established West Summerlin",
         "description": "Established homes in The Trails, Summerlin West. Mature landscaping, larger lots, and strong resale values. Listings and tours with Dr. Jan Duffy.",
         "price_range": "$650K – $1.5M",
-        "highlights": ["Mature trees", "Larger lots", "Established community", "Strong resale demand"],
+        "highlights": ["Mature trees", "Larger lots", "Resale homes", "Strong resale demand"],
         "summary": "The Trails is an established Summerlin village prized for mature landscaping, generous lot sizes, and consistent buyer demand.",
     },
     {
@@ -556,7 +556,7 @@ MANUAL_PAGE_SEO = {
     },
     "testimonials.html": {
         "title": "Client Testimonials | Dr. Jan Duffy | West Summerlin Real Estate",
-        "description": "Read client reviews for Dr. Jan Duffy, West Summerlin real estate agent. 4.9-star service across buying, selling, and investment transactions.",
+        "description": "Read client reviews for Dr. Jan Duffy, West Summerlin real estate agent, for buying, selling, and investment transactions.",
         "page_type": "WebPage",
         "breadcrumb": [
             {"name": "Home", "item": NAP["url"]},
@@ -1572,7 +1572,6 @@ def generate_testimonials():
         <div class="container fade-in">
             <p class="section-eyebrow">Client Success</p>
             <h1>Client Testimonials</h1>
-            <p>5.0★ on Realtor.com from 50 verified reviews by buyers, sellers, and investors.</p>
         </div>
     </section>
 
@@ -1637,7 +1636,7 @@ def generate_testimonials():
         "testimonials.html",
         "testimonials.html",
         "Client Testimonials | Dr. Jan Duffy | West Summerlin Real Estate",
-        "Read client reviews for Dr. Jan Duffy, West Summerlin real estate agent. 4.9-star service for buying, selling, and investment transactions in Summerlin.",
+        "Read client reviews for Dr. Jan Duffy, West Summerlin real estate agent, for buying, selling, and investment transactions in Summerlin.",
         [{"name": "Home", "item": NAP["url"]}, {"name": "Testimonials", "item": f"{NAP['url']}/testimonials.html"}],
         body,
         schema_extra,
