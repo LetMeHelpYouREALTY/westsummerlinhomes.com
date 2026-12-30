@@ -1572,6 +1572,7 @@ def generate_testimonials():
         <div class="container fade-in">
             <p class="section-eyebrow">Client Success</p>
             <h1>Client Testimonials</h1>
+            <p>4.9★ on Realtor.com from 51 reviews (December 2026) by buyers, sellers, and investors.</p>
         </div>
     </section>
 
